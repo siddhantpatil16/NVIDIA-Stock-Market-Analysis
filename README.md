@@ -132,18 +132,19 @@ Aspiring Data Analyst
 Skills: Excel | SQL | Power BI | Tableau | Python
 
 
+
 ## Dashboard Preview
 
 ### 1. NVIDIA Stock Market Overview
-![Screenshot Overview page](Screenshots/Screenshot%20Overview%20page.png)
+![Screenshot Overview page](Screenshot%20Overview%20page.png)
 
 ### 2. Technical Analysis
-![Screenshot Technical Analysis](Screenshots/Screenshot%20Technical%20Analysis.png)
+![Screenshot Technical Analysis](Screenshot%20Technical%20Analysis.png)
 
 ### 3. Market Trends
-![Screenshot Market Trends](Screenshots/Screenshot%20Market%20Trends.png)
+![Screenshot Market Trends](Screenshot%20Market%20Trends.png)
 
 ### 4. Key Insights
-![Screenshot Key Insights](Screenshots/Screenshot%20Key%20Insights.png)
+![Screenshot Key Insights](Screenshot%20Key%20Insights.png)
 
 
